@@ -1,0 +1,27 @@
+{
+    "version": "1.0.0",
+    "description": "Network monitor and debug toolkit for mobile apps",
+    "homepage": "https://github.com/christianalexandre/app-monitor",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/christianalexandre/app-monitor/releases/download/1.0.0/app-monitor-1.0.0-windows-x64.zip",
+            "hash": "7c3c24da78958791635253e1e1d3270f460276497f3ba217a4f6a87eea15211e"
+        }
+    },
+    "extract_dir": "App Monitor",
+    "shortcuts": [
+        [
+            "App Monitor.exe",
+            "App Monitor"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/christianalexandre/app-monitor/releases/download/$version/app-monitor-$version-windows-x64.zip"
+            }
+        }
+    }
+}

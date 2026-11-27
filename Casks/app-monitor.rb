@@ -1,6 +1,6 @@
 cask "app-monitor" do
-  version "1.1.0"
-  sha256 "cdba2f300d1b0c44b4ecb778a3a2d8a1c318c6976cce26dc7615cb04701cfcff"
+  version "1.1.1"
+  sha256 "08dcef50502c9f26096e01bf11aaf38c84ef312c44e7fd2a82e4bd326fd1fc46"
 
   url "https://github.com/christianalexandre/app-monitor/releases/download/desktop-#{version}/app-monitor-#{version}-macos-arm64.dmg"
   name "App Monitor"

@@ -1,16 +1,16 @@
 cask "app-monitor" do
-  version "1.0.0"
-  sha256 "d33008f2b5b65b74f779bc89cd1671f37453f32c889dc68f3e7e77779fdedcf1"
+  version "1.1.0"
+  sha256 "cdba2f300d1b0c44b4ecb778a3a2d8a1c318c6976cce26dc7615cb04701cfcff"
 
-  url "https://github.com/christianalexandre/app-monitor/releases/download/#{version}/app-monitor-#{version}-macos-arm64.dmg",
-      verified: "github.com/christianalexandre/app-monitor/"
+  url "https://github.com/christianalexandre/app-monitor/releases/download/desktop-#{version}/app-monitor-#{version}-macos-arm64.dmg"
   name "App Monitor"
   desc "Network monitor and debug toolkit for mobile apps"
   homepage "https://github.com/christianalexandre/app-monitor"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/christianalexandre/app-monitor"
+    regex(/^desktop-(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
   depends_on arch: :arm64

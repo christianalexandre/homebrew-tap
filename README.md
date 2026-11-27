@@ -1,7 +1,7 @@
 # App Monitor's Homebrew tap and Scoop bucket
 
 Written by [App Monitor](https://github.com/christianalexandre/app-monitor)'s publish workflow on each
-release; edits here are overwritten. Current version: `1.0.0`.
+release; edits here are overwritten. Current version: `1.1.0`.
 
 macOS (Apple silicon):
 
